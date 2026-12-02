@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "name": "PCHT2026 Marp", "path": "." }
+  ],
+  "settings": {
+    "markdown.marp.themes": ["./ohtf-pews.css"],
+    "markdown.marp.html": "all"
+  },
+  "extensions": {
+    "recommendations": ["marp-team.marp-vscode"]
+  }
+}

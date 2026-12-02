@@ -280,18 +280,6 @@ lang: en-GB
 ---
 
 <!-- Slide 17 -->
-<!-- _class: standard -->
-
-## ED-PEWS is next.
-
-<div class="ed-status">
-<div><h3>Inpatient NPEWS</h3><p>Pre-alpha prototype, not yet for clinical use</p></div>
-<div><h3>ED-PEWS</h3><p>Separate component proposed</p></div>
-</div>
-
----
-
-<!-- Slide 18 -->
 <!-- _class: end -->
 
 ## Dr Marcus Baw
@@ -324,14 +312,16 @@ lang: en-GB
 <a class="end__qr" href="https://ohtf.github.io/pcht2026/" target="_blank"><img alt="QR code for these slides" src="img/qr-slides.svg"/><span>Scan for the slides</span></a>
 </div>
 
+<p class="end__credit">Built with Marp | opencode | Opus 5.5</p>
+
 ---
 
-<!-- Slide 19 -->
+<!-- Slide 18 -->
 <!-- _paginate: false -->
 
 ---
 
-<!-- Slide 20 -->
+<!-- Slide 19 -->
 <!-- _class: standard -->
 
 ## How the open-source chart was built
@@ -354,7 +344,7 @@ lang: en-GB
 
 ---
 
-<!-- Slide 21 -->
+<!-- Slide 20 -->
 <!-- _class: risk -->
 
 ## The riskiest part: escalation

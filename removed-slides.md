@@ -60,3 +60,16 @@ Clinical review and integration partners.
 
 ## SPECIFICATION ALONE<br/>DOESN’T GET<br/>STANDARD CHARTS
 ```
+
+## ED-PEWS is next.
+
+```markdown
+<!-- _class: standard -->
+
+## ED-PEWS is next.
+
+<div class="ed-status">
+<div><h3>Inpatient NPEWS</h3><p>Pre-alpha prototype, not yet for clinical use</p></div>
+<div><h3>ED-PEWS</h3><p>Separate component proposed</p></div>
+</div>
+```

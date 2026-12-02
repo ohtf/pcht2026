@@ -251,6 +251,7 @@ section .end__qr img { width: 220px; height: 220px; }
 section .end__qr span { font-size: 18pt; font-weight: 700; color: var(--green); }
 section .end__org-socials { display: flex; gap: 28px; margin-top: 16px; line-height: 0; }
 section .end__org-socials img { width: 44px; height: 44px; }
+section .end__credit { position: absolute; left: 52px; bottom: 22px; margin: 0; color: var(--muted); font-size: 12pt; }
 .end__placeholder { color: var(--muted); border: 2px dashed var(--line); padding: 0 12px; }
 @media print {
   section .fragment { opacity: 1 !important; visibility: visible !important; }

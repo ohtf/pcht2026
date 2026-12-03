@@ -16,6 +16,7 @@ The deck is written in [Marp](https://marp.app/) Markdown.
 - `ohtf-pews.css` - theme.
 - `build` - regenerates `index.html` with pinned marp-cli 4.5.1 (`bash build`).
 - `view` - serves the deck locally at <http://127.0.0.1:8038/>.
+- `s/up` - builds, then serves the deck (`s/up 8040` for another port).
 - `removed-slides.md` - slides cut while slimming the talk down.
 
 GitHub Pages serves `index.html`, `assets/` and `img/` from `main`, so rebuild and commit `index.html` after editing.

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Build the deck, then serve it at http://127.0.0.1:8038/ (or the port given).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+bash build
+exec bash view "$@"

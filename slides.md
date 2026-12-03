@@ -84,14 +84,14 @@ lang: en-GB
 <!-- Slide 7 -->
 <!-- _class: procurement -->
 
-## Let’s do a Traditional Procurement with Suppliers
+## Let’s do a Traditional Procurement
 
-* Discuss the PEWS Specification with supplier. But the new ED-PEWS specification is **still in draft** and has not been made public.
-* **Agree the price** for the additional work - not clear **who is paying** for this, NHSE or Trusts. Just working out who pays could take months. And without a spec how do you even define the work?
-* **Development of the actual code** could take months.
-* **Clinical safety** checks on 50+ different implementations of a PEWS chart across the NHS
-* **Rollout** to ED clinical systems (possibly multiple in same trust)
-* **Staff training** (ideally happening before or at least at the same time as the rollout)
+* **Discuss the PEWS Specification with supplier**. New ED-PEWS specification is **still in draft** and has not been made public yet.
+* **Agree the price** for the additional work. It is not clear **who is paying** for this, NHSE or Trusts. Just working out who pays could take months. **And without a spec how do you even define the work?**
+* **Development of the actual code** could take months. For each supplier.
+* **Clinical safety** checks on complex and clinically risky functionality (escalations?!)
+* **Rollout** to ED clinical systems and **Staff training** (ideally happening before or at least at the same time as the rollout)
+* Find out it's terrible and doesn't meet clinical needs
 
 ---
 
@@ -244,6 +244,7 @@ lang: en-GB
 
 * Open source, shared, reference standard components
 * Single, clinically assured implementation
+* See it and try before it's implemented
 * Designed to be embeddable in multiple EPRs
 * Looks the same in every EPR - safer and more familiar
 * Pay once for a solid, safe, NHS-wide implementation
@@ -271,6 +272,17 @@ lang: en-GB
 <!-- Slide 16 -->
 <!-- _class: chart-slide -->
 
+<h2 class="sr-only">How do we know this approach works? We did it for growth</h2>
+
+<a class="chart-slide__link" href="https://growth.rcpch.ac.uk" rel="noopener" target="_blank" title="Open RCPCH Digital Growth Charts"><img alt="RCPCH Digital Growth Charts showing a fictional boy with growth hormone deficiency on a UK-WHO height chart. Opens growth.rcpch.ac.uk." src="img/growth-charts-ghdef-example.png"/></a>
+
+<p class="chart-slide__caption">How do we know this approach works? We did it for growth.</p>
+
+---
+
+<!-- Slide 17 -->
+<!-- _class: chart-slide -->
+
 <h2 class="sr-only">Open Source Digital PEWS Chart</h2>
 
 <a class="chart-slide__link" href="https://ohtf.github.io/digital-pews/demo.html#5-12y-deterioration" rel="noopener" target="_blank" title="Open the live demo"><img alt="Digital PEWS inpatient chart with synthetic observations; prototype, not approved for clinical use. Opens the live demo." src="img/inpatient-chart.png"/></a>
@@ -279,7 +291,7 @@ lang: en-GB
 
 ---
 
-<!-- Slide 17 -->
+<!-- Slide 18 -->
 <!-- _class: end -->
 
 ## Dr Marcus Baw
@@ -288,7 +300,6 @@ lang: en-GB
 <a href="https://github.com/pacharanero"><img alt="Marcus Baw on GitHub" src="img/social/github.svg"/></a>
 <a href="https://www.linkedin.com/in/marcus-baw-74418118b"><img alt="Marcus Baw on LinkedIn" src="img/social/linkedin.svg"/></a>
 <a href="https://bsky.app/profile/marcusbaw.com"><img alt="Marcus Baw on Bluesky" src="img/social/bluesky.svg"/></a>
-<a href="https://hachyderm.io/@marcus_baw"><img alt="Marcus Baw on Mastodon" src="img/social/mastodon.svg"/></a>
 <a href="https://x.com/marcus_baw"><img alt="Marcus Baw on X" src="img/social/x-twitter.svg"/></a>
 </p>
 
@@ -316,12 +327,12 @@ lang: en-GB
 
 ---
 
-<!-- Slide 18 -->
+<!-- Slide 19 -->
 <!-- _paginate: false -->
 
 ---
 
-<!-- Slide 19 -->
+<!-- Slide 20 -->
 <!-- _class: standard -->
 
 ## How the open-source chart was built
@@ -344,7 +355,7 @@ lang: en-GB
 
 ---
 
-<!-- Slide 20 -->
+<!-- Slide 21 -->
 <!-- _class: risk -->
 
 ## The riskiest part: escalation

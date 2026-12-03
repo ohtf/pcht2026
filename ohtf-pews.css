@@ -68,6 +68,7 @@ section .bio-header h2 { margin: 0; }
 section.chart-slide { display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 22px 40px; }
 section.chart-slide img { width: 1180px; height: 610px; object-fit: contain; }
 section.chart-slide--full img { height: 676px; }
+section .chart-slide__caption { margin: 0; color: var(--green); font-size: 26pt; font-weight: 700; }
 section .chart-slide__link { display: block; line-height: 0; text-decoration: none; }
 section.spec-card { display: flex !important; align-items: center; justify-content: center; }
 .spec { padding: 44px 64px 48px; background: var(--pale); border-left: 14px solid var(--green); font-family: 'Atkinson Hyperlegible Mono', monospace; }
